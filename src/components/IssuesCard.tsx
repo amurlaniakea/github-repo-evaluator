@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Pedro Sordo Martínez <amurlaniakea@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 import React, { useState } from "react";
 import { CodeIssue } from "../types";
 import { AlertCircle, AlertTriangle, Info, ChevronDown, ChevronUp, Copy, Check } from "lucide-react";

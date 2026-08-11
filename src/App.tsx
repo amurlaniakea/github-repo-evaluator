@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Pedro Sordo Martínez <amurlaniakea@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 import React, { useState, useEffect } from "react";
 import { EvaluationResult } from "./types";
 import ScoreGauge from "./components/ScoreGauge";
